@@ -17,6 +17,32 @@ The platform is designed to introduce the company, present its architectural and
 - Content management through an administrative interface
 - Responsive layouts for desktop, tablet, and mobile
 
+## Screenshots
+
+A visual showcase of the Bartar website. Screenshots are displayed in a flexible three-column gallery; add as many as you like.
+
+<!--
+To add a screenshot:
+1. Upload the image to this repository (for example, into the screenshots/ folder).
+2. Add a new <td> cell below and replace the filename and alt text.
+
+Copy this snippet for every new image:
+
+<td width="33%">
+  <img src="screenshots/your-image.png" alt="Describe this screenshot" width="100%">
+</td>
+
+Add up to three cells inside each <tr>. Start a new <tr> after every three images.
+-->
+
+<table>
+  <tr>
+    <td align="center">Add your first screenshot here</td>
+    <td align="center">Add your second screenshot here</td>
+    <td align="center">Add your third screenshot here</td>
+  </tr>
+</table>
+
 ## Technology stack
 
 | Layer | Technologies |
@@ -41,7 +67,7 @@ This repository contains public-facing project documentation only. It does not c
 
 ## Project status
 
-This page is a portfolio overview, not a claim that the application is currently deployed or production-ready. A live demo link and verified product screenshots can be added when they are available.
+This page is a portfolio overview, not a claim that the application is currently deployed or production-ready. A live demo link can be added when it is available.
 
 ---
 
